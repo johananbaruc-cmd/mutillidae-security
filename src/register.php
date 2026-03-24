@@ -65,14 +65,7 @@
 				$lFirstName = $_POST["firstname"];
 				$lLastName = $_POST["lastname"];
 				$lPostedCSRFToken = $_POST['csrf-token'];
-			} else {
-				$lUsername = $_REQUEST["username"];
-				$lPassword = $_REQUEST["password"];
-				$lConfirmedPassword = $_REQUEST["confirm_password"];
-				$lUserSignature = $_REQUEST["my_signature"];
-				$lFirstName = $_REQUEST["firstname"];
-				$lLastName = $_REQUEST["lastname"];
-				$lPostedCSRFToken = $_REQUEST['csrf-token'];
+	
 			}
 	   		
 	   		if ($lEncodeOutput){
